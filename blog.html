@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Блог — Smart-Quick</title>
+  <meta name="description" content="Полезные статьи: HoReCa, сплит-системы, холодильные камеры." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html"><span class="logo"></span><span class="brand-title">Smart-Quick</span></a>
+      <div class="nav-actions">
+        <a class="iconbtn" href="search.html" aria-label="Поиск">⌕</a>
+        <button class="iconbtn" data-menu-open aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop" aria-hidden="true"></div>
+<div class="drawer" role="dialog" aria-label="Меню">
+  <div class="drawer-head">
+    <div class="brand"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div>
+    <button class="iconbtn" data-menu-close aria-label="Закрыть меню">✕</button>
+  </div>
+  <div class="drawer-links">
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="price.html">Цены</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Блог</a>
+    <a href="contacts.html">Контакты</a>
+  </div>
+  <div class="drawer-cta">
+    <a class="btn primary" href="contacts.html">Оставить заявку</a>
+    <a class="btn" href="tel:+79261000521">Позвонить</a>
+  </div>
+</div>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="card item">
+        <span class="chip"><span class="dot"></span> Полезные материалы</span>
+        <h1 class="h1" style="margin-bottom:6px">Блог</h1>
+        <p class="lead">Короткие статьи, которые помогают избежать простоев и дорогих поломок.</p>
+
+        <div class="searchbar">
+          <input placeholder="Поиск по статьям…" onclick="location.href='search.html'">
+          <a class="btn" href="search.html">Найти</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="card list">
+
+        <a id="post1" href="contacts.html">
+          <b>Как понять, что холодильная камера теряет холод</b>
+          <div class="meta">Тема: холодильные камеры • признаки утечки/обмерзания • что проверить</div>
+          <div class="small" style="margin-top:8px; color:rgba(234,240,255,.75)">
+            Если температура “плывёт”, продукты портятся, компрессор работает без остановки — нужно проверить теплообмен, обмерзание, утечки и настройки контроллера.
+          </div>
+        </a>
+
+        <a id="post2" href="contacts.html">
+          <b>ТО сплит-систем: что входит и как часто делать</b>
+          <div class="meta">Тема: сплит-системы • обслуживание • чистка</div>
+          <div class="small" style="margin-top:8px; color:rgba(234,240,255,.75)">
+            Регулярное ТО снижает расход электроэнергии, убирает запахи и продлевает ресурс компрессора. Обычно — 1–2 раза в сезон, чаще в пыльных помещениях.
+          </div>
+        </a>
+
+        <a id="post3" href="contacts.html">
+          <b>Частые поломки оборудования HoReCa и как их избежать</b>
+          <div class="meta">Тема: ресторанное оборудование • сервис • профилактика</div>
+          <div class="small" style="margin-top:8px; color:rgba(234,240,255,.75)">
+            Перегрев, накипь, засоры, износ расходников — самые частые причины простоя. Профилактика дешевле аварийного ремонта.
+          </div>
+        </a>
+
+      </div>
+
+      <div class="section" style="padding-bottom:0">
+        <div class="card callout">
+          <h3>Хотите, чтобы мы оценили вашу ситуацию?</h3>
+          <p>Опишите проблему — подскажем варианты и порядок стоимости.</p>
+          <div class="row">
+            <a class="btn primary" href="contacts.html">Оставить заявку</a>
+            <a class="btn" href="tel:+79261000521">Позвонить</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div><div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div><div class="small">© <span id="y"></span></div></div>
+  <div class="small"><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
+  <div class="small"><a href="services.html">Услуги</a><br/><a href="contacts.html">Контакты</a></div>
+</div></div></footer>
+
+<nav class="mobilebar" aria-label="Быстрые действия">
+  <a class="primary" href="contacts.html">Заявка</a>
+  <a href="tel:+79261000521">Звонок</a>
+  <a href="https://wa.me/79261000521" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

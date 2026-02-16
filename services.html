@@ -4,16 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Услуги — Smart-Quick</title>
-  <meta name="description" content="Полный цикл услуг: ремонт, монтаж и обслуживание технологического, климатического и холодильного оборудования." />
+  <meta name="description" content="Каталог услуг: ресторанное оборудование, сплит-системы, холодильные камеры." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
 <header class="header">
   <div class="container">
     <div class="nav">
       <a class="brand" href="index.html"><span class="logo"></span><span class="brand-title">Smart-Quick</span></a>
       <div class="nav-actions">
+        <a class="iconbtn" href="search.html" aria-label="Поиск">⌕</a>
         <button class="iconbtn" data-menu-open aria-label="Открыть меню">☰</button>
       </div>
     </div>
@@ -29,7 +29,9 @@
   <div class="drawer-links">
     <a href="index.html">Главная</a>
     <a href="services.html">Услуги</a>
-    <a href="about.html">О компании</a>
+    <a href="price.html">Цены</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Блог</a>
     <a href="contacts.html">Контакты</a>
   </div>
   <div class="drawer-cta">
@@ -42,81 +44,39 @@
   <section class="section">
     <div class="container">
       <div class="card item">
-        <span class="chip"><span class="dot"></span> Полный цикл: ремонт • монтаж • ТО</span>
+        <span class="chip"><span class="dot"></span> Каталог услуг</span>
         <h1 class="h1" style="margin-bottom:6px">Услуги</h1>
-        <p class="lead">Работаем с коммерческими объектами: рестораны/кафе, магазины, склады, пекарни, торговые центры.</p>
-      </div>
-    </div>
-  </section>
+        <p class="lead">Выберите направление — откроется отдельная страница с описанием, перечнем работ и CTA.</p>
 
-  <section class="section" id="tech">
-    <div class="container">
-      <div class="section-title">
-        <h2>Технологическое / ресторанное оборудование</h2>
-        <p>HoReCa и пищевые производства</p>
-      </div>
-      <div class="grid">
-        <div class="card item">
-          <h3>Ремонт</h3>
-          <p>Диагностика, устранение неисправностей, восстановление работы оборудования.</p>
-        </div>
-        <div class="card item">
-          <h3>Сервис и ТО</h3>
-          <p>Плановые работы для стабильной эксплуатации и продления ресурса.</p>
+        <div class="searchbar">
+          <input placeholder="Поиск по услугам и статьям…" onclick="location.href='search.html'">
+          <a class="btn" href="search.html">Найти</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="split">
+  <section class="section">
     <div class="container">
-      <div class="section-title">
-        <h2>Сплит-системы / VRV / VRF</h2>
-        <p>Сервис, монтаж, обслуживание</p>
-      </div>
       <div class="grid">
-        <div class="card item">
-          <h3>Сервисное обслуживание</h3>
-          <p>Чистка фильтров и радиатора, дезинфекция, диагностика, проверка режимов.</p>
-        </div>
-        <div class="card item">
-          <h3>Монтаж и ремонт</h3>
-          <p>Подбор решения, установка, устранение утечек/ошибок, восстановление работы.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <a class="card item" href="service-restaurant.html">
+          <h3>Ресторанное оборудование (HoReCa)</h3>
+          <p>Ремонт и обслуживание технологического оборудования кухни и пищевых производств.</p>
+          <div class="meta">Перейти →</div>
+        </a>
 
-  <section class="section" id="cold">
-    <div class="container">
-      <div class="section-title">
-        <h2>Холодильные камеры / морозильные камеры</h2>
-        <p>Монтаж «под ключ» и сервис</p>
-      </div>
-      <div class="grid">
-        <div class="card item">
-          <h3>Монтаж под ключ</h3>
-          <p>Подбор холодильных агрегатов под назначение камеры, установка и запуск.</p>
-        </div>
-        <div class="card item">
-          <h3>Ремонт и обслуживание</h3>
-          <p>Заправка хладагентом, поиск и устранение утечек, замены узлов, ТО.</p>
-        </div>
-      </div>
+        <a class="card item" href="service-split.html">
+          <h3>Сплит-системы / VRF / VRV</h3>
+          <p>Монтаж, ремонт, сервисное обслуживание, чистка и дезинфекция.</p>
+          <div class="meta">Перейти →</div>
+        </a>
 
-      <div class="section" style="padding-bottom:0">
-        <div class="card callout">
-          <div>
-            <h3>Нужна точная стоимость без сюрпризов?</h3>
-            <p>Оставьте заявку — уточним параметры и скажем цену после диагностики.</p>
-          </div>
-          <div class="row">
-            <a class="btn primary" href="contacts.html">Рассчитать</a>
-            <a class="btn" href="tel:+79261000521">Позвонить</a>
-          </div>
-        </div>
+        <a class="card item" href="service-cold.html">
+          <h3>Холодильные камеры</h3>
+          <p>Монтаж “под ключ”, ремонт, ТО, подбор агрегатов под назначение.</p>
+          <div class="meta">Перейти →</div>
+        </a>
       </div>
-
     </div>
   </section>
 </main>
@@ -124,19 +84,9 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
-      <div>
-        <div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div>
-        <div class="small">© <span id="y"></span> smart-quick.ru</div>
-      </div>
-      <div class="small">
-        <div><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
-        <div><b>Адрес:</b> Москва, ул. Нижняя Первомайская, 42, офис 675</div>
-      </div>
-      <div class="small">
-        <a href="index.html">Главная</a><br/>
-        <a href="about.html">О компании</a><br/>
-        <a href="contacts.html">Контакты</a>
-      </div>
+      <div><div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div><div class="small">© <span id="y"></span></div></div>
+      <div class="small"><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
+      <div class="small"><a href="price.html">Цены</a><br/><a href="faq.html">FAQ</a><br/><a href="contacts.html">Контакты</a></div>
     </div>
   </div>
 </footer>
@@ -144,7 +94,7 @@
 <nav class="mobilebar" aria-label="Быстрые действия">
   <a class="primary" href="contacts.html">Заявка</a>
   <a href="tel:+79261000521">Звонок</a>
-  <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://wa.me/79261000521" target="_blank" rel="noopener">WhatsApp</a>
 </nav>
 
 <script>document.getElementById("y").textContent = new Date().getFullYear();</script>

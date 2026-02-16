@@ -4,16 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Контакты — Smart-Quick</title>
-  <meta name="description" content="Контакты Smart-Quick: Москва и МО. Адрес, телефон, форма заявки на выезд и диагностику." />
+  <meta name="description" content="Контакты Smart-Quick: заявка на выезд/диагностику, телефон и мессенджеры." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
 <header class="header">
   <div class="container">
     <div class="nav">
       <a class="brand" href="index.html"><span class="logo"></span><span class="brand-title">Smart-Quick</span></a>
       <div class="nav-actions">
+        <a class="iconbtn" href="search.html" aria-label="Поиск">⌕</a>
         <button class="iconbtn" data-menu-open aria-label="Открыть меню">☰</button>
       </div>
     </div>
@@ -29,12 +29,14 @@
   <div class="drawer-links">
     <a href="index.html">Главная</a>
     <a href="services.html">Услуги</a>
-    <a href="about.html">О компании</a>
+    <a href="price.html">Цены</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Блог</a>
     <a href="contacts.html">Контакты</a>
   </div>
   <div class="drawer-cta">
     <a class="btn primary" href="tel:+79261000521">Позвонить</a>
-    <a class="btn" href="services.html">К услугам</a>
+    <a class="btn" href="https://wa.me/79261000521" target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </div>
 
@@ -42,9 +44,9 @@
   <section class="section">
     <div class="container">
       <div class="card item">
-        <span class="chip"><span class="dot"></span> Перезвоним и проконсультируем</span>
+        <span class="chip"><span class="dot"></span> Быстрая связь</span>
         <h1 class="h1" style="margin-bottom:6px">Контакты</h1>
-        <p class="lead">Оставьте заявку — уточним задачу и предложим план ремонта/обслуживания.</p>
+        <p class="lead">Оставьте заявку — уточним задачу и предложим план работ (HoReCa / сплиты / камеры).</p>
       </div>
     </div>
   </section>
@@ -67,7 +69,7 @@
             </div>
 
             <div class="field">
-              <label for="message">Что сломалось / что нужно сделать?</label>
+              <label for="message">Опишите проблему</label>
               <textarea id="message" name="message" placeholder="Тип оборудования, симптомы, адрес объекта, срочность…"></textarea>
             </div>
 
@@ -89,26 +91,27 @@
               <span><a href="tel:+79261000521">+7-926-1000-521</a></span>
             </div>
             <div class="kpi">
+              <b>WhatsApp</b>
+              <span><a href="https://wa.me/79261000521" target="_blank" rel="noopener">Написать</a></span>
+            </div>
+            <div class="kpi">
               <b>География</b>
               <span>Москва и МО</span>
             </div>
             <div class="kpi">
-              <b>Адрес</b>
-              <span>ул. Нижняя Первомайская, 42, офис 675</span>
-            </div>
-            <div class="kpi">
-              <b>Выезд</b>
-              <span>до 50 км за МКАД</span>
+              <b>Режим</b>
+              <span>по договорённости</span>
             </div>
           </div>
 
           <hr class="line" />
 
           <div class="small" style="color:rgba(234,240,255,.75)">
-            <b>Подскажем по телефону:</b><br/>
-            • что вероятнее всего вышло из строя<br/>
-            • порядок стоимости<br/>
-            • можно ли восстановить в день обращения
+            <b>Что ускорит помощь:</b><br/>
+            • модель/бренд (если есть)<br/>
+            • фото шильдика/ошибки<br/>
+            • кратко: “что происходит”<br/>
+            • адрес и срочность
           </div>
         </aside>
       </div>
@@ -116,33 +119,19 @@
   </section>
 </main>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div>
-        <div class="small">© <span id="y"></span> smart-quick.ru</div>
-      </div>
-      <div class="small">
-        <div><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
-        <div><b>Адрес:</b> Москва, ул. Нижняя Первомайская, 42, офис 675</div>
-      </div>
-      <div class="small">
-        <a href="index.html">Главная</a><br/>
-        <a href="services.html">Услуги</a><br/>
-        <a href="about.html">О компании</a>
-      </div>
-    </div>
-  </div>
-</footer>
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div><div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div><div class="small">© <span id="y"></span></div></div>
+  <div class="small"><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
+  <div class="small"><a href="services.html">Услуги</a><br/><a href="faq.html">FAQ</a><br/><a href="blog.html">Блог</a></div>
+</div></div></footer>
 
 <nav class="mobilebar" aria-label="Быстрые действия">
   <a class="primary" href="tel:+79261000521">Звонок</a>
   <a href="contacts.html">Заявка</a>
-  <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://wa.me/79261000521" target="_blank" rel="noopener">WhatsApp</a>
 </nav>
 
-<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
 <script src="script.js"></script>
 </body>
 </html>
