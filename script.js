@@ -1,14 +1,24 @@
-(function () {
-  const nav = document.querySelector(".nav");
-  const burger = document.querySelector(".burger");
-  if (burger && nav) {
-    burger.addEventListener("click", () => {
-      nav.classList.toggle("open");
-      burger.setAttribute("aria-expanded", nav.classList.contains("open") ? "true" : "false");
-    });
+(() => {
+  const openBtn = document.querySelector("[data-menu-open]");
+  const closeBtn = document.querySelector("[data-menu-close]");
+  const backdrop = document.querySelector(".drawer-backdrop");
+
+  function openMenu(){
+    document.body.classList.add("menu-open");
+  }
+  function closeMenu(){
+    document.body.classList.remove("menu-open");
   }
 
-  // "Фейковая" отправка формы (без backend)
+  if (openBtn) openBtn.addEventListener("click", openMenu);
+  if (closeBtn) closeBtn.addEventListener("click", closeMenu);
+  if (backdrop) backdrop.addEventListener("click", closeMenu);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMenu();
+  });
+
+  // fake submit
   const form = document.querySelector("form[data-contact]");
   if (form) {
     const toast = document.querySelector(".toast");
@@ -20,7 +30,7 @@
       const msg = String(fd.get("message") || "").trim();
 
       if (!name || phone.length < 6 || msg.length < 8) {
-        alert("Проверьте поля: имя, телефон и сообщение (минимум 8 символов).");
+        alert("Проверьте поля: имя, телефон и описание (минимум 8 символов).");
         return;
       }
       form.reset();

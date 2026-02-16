@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>О компании — Smart-Quick</title>
+  <meta name="description" content="О компании Smart-Quick: сервис для коммерческих объектов, выезд, гарантия, стандарты работ." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html"><span class="logo"></span><span class="brand-title">Smart-Quick</span></a>
+      <div class="nav-actions">
+        <button class="iconbtn" data-menu-open aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop" aria-hidden="true"></div>
+<div class="drawer" role="dialog" aria-label="Меню">
+  <div class="drawer-head">
+    <div class="brand"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div>
+    <button class="iconbtn" data-menu-close aria-label="Закрыть меню">✕</button>
+  </div>
+  <div class="drawer-links">
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="about.html">О компании</a>
+    <a href="contacts.html">Контакты</a>
+  </div>
+  <div class="drawer-cta">
+    <a class="btn primary" href="contacts.html">Оставить заявку</a>
+    <a class="btn" href="tel:+79261000521">Позвонить</a>
+  </div>
+</div>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="card item">
+        <span class="chip"><span class="dot"></span> Надёжность для коммерческих объектов</span>
+        <h1 class="h1" style="margin-bottom:6px">О компании</h1>
+        <p class="lead">
+          Мы не “просто чиним технику” — мы обеспечиваем стабильную работу бизнеса: холодильное, климатическое и технологическое оборудование.
+          Работаем в Москве и Московской области, организуем выезд, диагностику и ремонт в кратчайшие сроки.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Почему нам доверяют</h2>
+        <p>Фокус на результате и ответственности</p>
+      </div>
+
+      <div class="grid">
+        <div class="card item">
+          <h3>Прозрачность</h3>
+          <p>Объясняем причину поломки и предлагаем решение до начала работ.</p>
+        </div>
+        <div class="card item">
+          <h3>Скорость</h3>
+          <p>Собственный выездной сервис: минимизируем простой оборудования.</p>
+        </div>
+        <div class="card item">
+          <h3>Гарантия</h3>
+          <p>Даём гарантию на работы, оформляем документы и рекомендации по ТО.</p>
+        </div>
+      </div>
+
+      <div class="section" style="padding-bottom:0">
+        <div class="card callout">
+          <div>
+            <h3>Нужен приоритетный выезд?</h3>
+            <p>Оставьте заявку — перезвоним и подскажем план действий.</p>
+          </div>
+          <div class="row">
+            <a class="btn primary" href="contacts.html">Оставить заявку</a>
+            <a class="btn" href="tel:+79261000521">Позвонить</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px"><span class="logo"></span><span class="brand-title">Smart-Quick</span></div>
+        <div class="small">© <span id="y"></span> smart-quick.ru</div>
+      </div>
+      <div class="small">
+        <div><b>Телефон:</b> <a href="tel:+79261000521">+7-926-1000-521</a></div>
+        <div><b>Адрес:</b> Москва, ул. Нижняя Первомайская, 42, офис 675</div>
+      </div>
+      <div class="small">
+        <a href="index.html">Главная</a><br/>
+        <a href="services.html">Услуги</a><br/>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobilebar" aria-label="Быстрые действия">
+  <a class="primary" href="contacts.html">Заявка</a>
+  <a href="tel:+79261000521">Звонок</a>
+  <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>
