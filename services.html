@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Услуги — Смарт-Квик</title>
+  <meta name="description" content="Проектирование, продажа, монтаж и обслуживание вентиляции, кондиционирования и холодильного оборудования." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav" aria-label="Навигация">
+      <a class="brand" href="index.html"><span class="logo"></span><span>Смарт-Квик</span></a>
+      <div class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="manufacturers.html">Производители</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn" href="contacts.html">Рассчитать стоимость</a>
+        <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <h1>Услуги</h1>
+      <p>Полный перечень работ в климатической сфере: проектирование, поставка оборудования, монтаж, ремонт и сервисное обслуживание.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Вентиляция</h2>
+        <p>От расчёта до обслуживания</p>
+      </div>
+      <div class="grid-3">
+        <div class="card item">
+          <h3>Проектирование</h3>
+          <p>Расчёт воздухообмена, подбор решений под нормативы и особенности объекта.</p>
+        </div>
+        <div class="card item">
+          <h3>Монтаж и пусконаладка</h3>
+          <p>Монтаж трасс и оборудования, настройка, ввод в эксплуатацию.</p>
+        </div>
+        <div class="card item">
+          <h3>Ремонт и ТО</h3>
+          <p>Диагностика, регламентное обслуживание, устранение неисправностей в кратчайшие сроки.</p>
+        </div>
+      </div>
+
+      <hr class="line" />
+
+      <div class="section-title">
+        <h2>Кондиционирование</h2>
+        <p>Бытовые и промышленные системы</p>
+      </div>
+      <div class="grid-3">
+        <div class="card item">
+          <h3>Подбор и продажа</h3>
+          <p>Подбираем оборудование под площадь, теплопритоки и режим эксплуатации.</p>
+        </div>
+        <div class="card item">
+          <h3>Установка</h3>
+          <p>Монтаж с соблюдением технологий и аккуратной трассировкой коммуникаций.</p>
+        </div>
+        <div class="card item">
+          <h3>Гарантия и постгарантия</h3>
+          <p>Сервис инженерами, прошедшими обучение у производителей.</p>
+        </div>
+      </div>
+
+      <hr class="line" />
+
+      <div class="section-title">
+        <h2>Холодильное оборудование</h2>
+        <p>Сервис и восстановление работы</p>
+      </div>
+      <div class="grid-3">
+        <div class="card item">
+          <h3>Монтаж</h3>
+          <p>Установка, подключение, настройка и проверка режимов.</p>
+        </div>
+        <div class="card item">
+          <h3>Ремонт</h3>
+          <p>Быстрая диагностика и устранение причин остановки оборудования.</p>
+        </div>
+        <div class="card item">
+          <h3>Регламентное обслуживание</h3>
+          <p>Плановые работы для стабильной эксплуатации и продления ресурса.</p>
+        </div>
+      </div>
+
+      <hr class="line" />
+
+      <div class="card item" style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+        <div>
+          <h3 style="margin:0 0 6px;">Хотите быстрый расчёт?</h3>
+          <p style="margin:0; color:rgba(234,240,255,.75)">Пришлите параметры объекта — предложим 2–3 варианта по цене/эффективности.</p>
+        </div>
+        <a class="btn primary" href="contacts.html">Оставить заявку</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px"><span class="logo"></span><span>Смарт-Квик</span></div>
+        <div class="small">© <span id="y"></span> ООО «Смарт-Квик»</div>
+      </div>
+      <div class="small">
+        <div><b>Телефон:</b> +7 (900) 000-00-00</div>
+        <div><b>Почта:</b> info@smart-quick.ru</div>
+      </div>
+      <div class="small">
+        <a href="manufacturers.html">Производители</a><br/>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

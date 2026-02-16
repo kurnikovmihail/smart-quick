@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты — Смарт-Квик</title>
+  <meta name="description" content="Заявка на расчёт и консультацию. Монтаж и сервис систем вентиляции, кондиционирования и холода." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav" aria-label="Навигация">
+      <a class="brand" href="index.html"><span class="logo"></span><span>Смарт-Квик</span></a>
+      <div class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="manufacturers.html">Производители</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn" href="services.html">Смотреть услуги</a>
+        <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <h1>Контакты</h1>
+      <p>Оставьте заявку — мы уточним задачу, предложим решение, оборудование и стоимость. Работаем быстро и по технологии.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card form">
+          <h2 style="margin:0 0 10px; font-size:20px; letter-spacing:-.3px;">Заявка на расчёт / сервис</h2>
+
+          <form data-contact>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" placeholder="Например, Михаил" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" />
+            </div>
+
+            <div class="field">
+              <label for="message">Опишите задачу</label>
+              <textarea id="message" name="message" placeholder="Тип объекта, площадь, что нужно: вентиляция/кондиционер/холод, сроки…"></textarea>
+            </div>
+
+            <button class="btn primary" type="submit">Отправить</button>
+            <div class="toast" role="status" aria-live="polite"></div>
+
+            <p class="small" style="margin:12px 0 0">
+              Нажимая «Отправить», вы соглашаетесь на обработку данных для связи с вами.
+            </p>
+          </form>
+        </div>
+
+        <aside class="card item">
+          <h2 style="margin:0 0 10px; font-size:20px; letter-spacing:-.3px;">Реквизиты</h2>
+          <p style="margin:0 0 10px; color:rgba(234,240,255,.75)">
+            Здесь подставь реальные контакты, адрес, мессенджеры. Можно добавить карту (iframe) позже.
+          </p>
+
+          <div class="kpis">
+            <div class="kpi">
+              <b>Телефон</b>
+              <span>+7 (900) 000-00-00</span>
+            </div>
+            <div class="kpi">
+              <b>Почта</b>
+              <span>info@smart-quick.ru</span>
+            </div>
+            <div class="kpi">
+              <b>График</b>
+              <span>Пн-Сб 09:00–19:00</span>
+            </div>
+            <div class="kpi">
+              <b>Выезд</b>
+              <span>по городу и области</span>
+            </div>
+          </div>
+
+          <hr class="line" />
+
+          <div class="card" style="border-radius:16px; padding:14px; background:rgba(0,0,0,.18); border:1px solid rgba(255,255,255,.10); box-shadow:none;">
+            <b>Преимущества сервиса</b>
+            <div class="small" style="margin-top:8px; color:rgba(234,240,255,.75)">
+              • Квалифицированные бригады, профессиональный инструмент<br/>
+              • Знания типовых неисправностей и быстрые способы устранения<br/>
+              • Гарантийное и послегарантийное обслуживание<br/>
+              • Обучение специалистов на месте (при необходимости)
+            </div>
+          </div>
+
+          <p class="small" style="margin:10px 0 0">
+            <b>Адрес:</b> г. ________, ул. ________, д. __ 
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px"><span class="logo"></span><span>Смарт-Квик</span></div>
+        <div class="small">© <span id="y"></span> ООО «Смарт-Квик»</div>
+      </div>
+      <div class="small">
+        <a href="index.html">Главная</a><br/>
+        <a href="services.html">Услуги</a><br/>
+        <a href="manufacturers.html">Производители</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>
